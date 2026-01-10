@@ -57,11 +57,12 @@ class LigneCommande:
         return self.qte_livre
 
 if "__main__" == __name__:
+    
+    # Cree des produits
     p1 = Produit("A758", "Shampoo", 150, 250)
     p2 = Produit("B785", "Savon", 100, 150)
     p3 = Produit("C485", "Smartphone", 1000, 2500)
 
-    # Cree des produits
     p1.afficher_informations()
     p2.afficher_informations()
     p3.afficher_informations()
