@@ -41,14 +41,13 @@ class Commande:
     
     def ajouter_ligne_commande(self, ligne_commande:LigneCommande):
         self.lignes_commande.append(ligne_commande)
-        # Diminuer la quantite livre de la quatite de produit
-        qte_a_diminuer = ligne_commande.get_qte_livre()
-        ligne_commande.get_produit().diminue_nbre_exemplaires(qte_a_diminuer)
 
 class LigneCommande:
     def __init__(self, produit:Produit, qte_livre):
         self.produit = produit
         self.qte_livre = qte_livre
+        # Diminuer la quantite livre de la quatite de produit
+        produit.diminue_nbre_exemplaires(qte_livre)
     
     def get_produit(self):
         return self.produit
